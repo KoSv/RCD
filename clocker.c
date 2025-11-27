@@ -1,3 +1,19 @@
+#include <Arduino.h>
+
+// // the setup function runs once when you press reset or power the board
+// void setup() {
+//   // initialize digital pin LED_BUILTIN as an output.
+//   pinMode(LED_BUILTIN, OUTPUT);
+// }
+
+// // the loop function runs over and over again forever
+// void loop() {
+//   digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+//   delay(500);                      // wait for a second
+//   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+//   delay(500);                      // wait for a second
+// }
+
 // VERSION 1.1.1: Reversed orientation of Spread switch
 // Version 1.1:--Added Spread Mode
 
@@ -229,13 +245,20 @@ int main(void){
 			}
 
 			div0=divby(d,t,0,spreadmode_switch);
-			div1=divby(d,t,1,spreadmode_switch);
-			div2=divby(d,t,2,spreadmode_switch);
-			div3=divby(d,t,3,spreadmode_switch);
-			div4=divby(d,t,4,spreadmode_switch);
-			div5=divby(d,t,5,spreadmode_switch);
-			div6=divby(d,t,6,spreadmode_switch);
-			div7=divby(d,t,7,spreadmode_switch);
+			div1=divby(d,t,0,spreadmode_switch);
+      div2=divby(d,t,0,spreadmode_switch);
+      div3=divby(d,t,1,spreadmode_switch);
+      div4=divby(d,t,2,spreadmode_switch);
+      div5=divby(d,t,3,spreadmode_switch);
+      div6=divby(d,t,3,spreadmode_switch);
+      div7=divby(d,t,3,spreadmode_switch);
+
+			// div2=divby(d,t,2,spreadmode_switch);
+			// div3=divby(d,t,3,spreadmode_switch);
+			// div4=divby(d,t,4,spreadmode_switch);
+			// div5=divby(d,t,5,spreadmode_switch);
+			// div6=divby(d,t,6,spreadmode_switch);
+			// div7=divby(d,t,7,spreadmode_switch);
 		}
 
 

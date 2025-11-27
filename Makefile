@@ -47,7 +47,7 @@ OPTLEVEL=s
 # one of the valid "-c PROGRAMMER-ID" values 
 # described in the avrdude info page.
 # 
-AVRDUDE_PROGRAMMERID=avrispmkII
+AVRDUDE_PROGRAMMERID=atmelavr
 #AVRDUDE_PROGRAMMERID=dragon_isp
 
 # port--serial or parallel port to which your 
